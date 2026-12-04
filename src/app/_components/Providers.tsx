@@ -1,4 +1,4 @@
-import { ClientThemeProvider } from "@wrksz/themes/client";
+import { ThemeProvider } from "@wrksz/themes/next";
 import { Provider as JotaiProvider } from "jotai";
 import { NuqsAdapter } from "nuqs/adapters/next/app";
 
@@ -6,16 +6,16 @@ import { SettingsStoreProvider } from "@/zustand/providers/settings";
 
 export default function Providers({ children }: React.PropsWithChildren) {
   return (
-    <NuqsAdapter>
-      <ClientThemeProvider
-        attribute="data-theme"
-        storage="hybrid"
-        defaultTheme="system"
-      >
-        <SettingsStoreProvider>
+    <ThemeProvider
+      attribute="data-theme"
+      storage="hybrid"
+      defaultTheme="system"
+    >
+      <SettingsStoreProvider>
+        <NuqsAdapter>
           <JotaiProvider>{children}</JotaiProvider>
-        </SettingsStoreProvider>
-      </ClientThemeProvider>
-    </NuqsAdapter>
+        </NuqsAdapter>
+      </SettingsStoreProvider>
+    </ThemeProvider>
   );
 }
