@@ -1,6 +1,6 @@
 import { cn } from "cn";
 
-import { Menu } from "@/components/daisy-ui/menu";
+import { Menu } from "@/daisy-ui/menu";
 import type { MenuItem } from "@/types/menu";
 
 import MenuNode from "./MenuNode";

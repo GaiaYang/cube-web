@@ -1,4 +1,4 @@
-import { buttonVariants } from "@/components/daisy-ui/button";
+import { buttonVariants } from "@/daisy-ui/button";
 
 export default function GithubButton() {
   return (

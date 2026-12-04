@@ -1,8 +1,8 @@
 import { RotateCcwIcon } from "lucide-react";
 import { FormProvider } from "react-hook-form";
 
-import { Button } from "@/components/daisy-ui/button";
-import { Join } from "@/components/daisy-ui/join";
+import { Button } from "@/daisy-ui/button";
+import { Join } from "@/daisy-ui/join";
 
 import AlgorithmInput from "./AlgorithmInput";
 import useAlgorithmForm from "./hooks/useAlgorithmForm";
@@ -37,7 +37,6 @@ export default function InPlaceForm() {
             {enabledProfiles.map(({ subtitle, id }) => (
               <Button
                 key={id}
-                type="button"
                 joinItem
                 onClick={() => {
                   convertInPlace(id);

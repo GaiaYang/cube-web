@@ -1,7 +1,7 @@
 import { cn } from "cn";
 
-import { Divider } from "@/components/daisy-ui/divider";
-import { Skeleton } from "@/components/daisy-ui/skeleton";
+import { Divider } from "@/daisy-ui/divider";
+import { Skeleton } from "@/daisy-ui/skeleton";
 import type { CommonDefinition } from "@/types/cube/common";
 
 import AlgorithmDisplay from "./AlgorithmDisplay";

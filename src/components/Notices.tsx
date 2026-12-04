@@ -1,6 +1,6 @@
 import { ConstructionIcon, InfoIcon, PickaxeIcon } from "lucide-react";
 
-import { Alert } from "@/components/daisy-ui/alert";
+import { Alert } from "@/daisy-ui/alert";
 
 export interface NoticesProps {
   type?: "in-progress" | "under-construction" | "mention";

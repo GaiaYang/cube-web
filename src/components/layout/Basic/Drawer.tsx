@@ -1,13 +1,15 @@
+import { cn } from "cn";
 import { XIcon } from "lucide-react";
 
-import { buttonVariants } from "@/components/daisy-ui/button";
+import { buttonVariants } from "@/daisy-ui/button";
 import {
   Drawer as DaisyDrawer,
   DrawerContent,
   DrawerOverlay,
   DrawerSide,
-} from "@/components/daisy-ui/drawer";
-import { Menu } from "@/components/daisy-ui/menu";
+} from "@/daisy-ui/drawer";
+import { Menu } from "@/daisy-ui/menu";
+import { NavbarEnd, NavbarStart } from "@/daisy-ui/navbar";
 
 import { drawerId, drawerSideId, drawerToggleId } from "./config";
 import DrawerMenu from "./DrawerMenu";
@@ -38,19 +40,21 @@ export default function Drawer({
         <DrawerOverlay htmlFor={drawerToggleId} aria-label="關閉菜單" />
         <aside aria-label="側邊導航區塊" className="bg-base-100 min-h-dvh w-72">
           <DrawerNavbar>
-            <LogoButton />
-            <div className="flex-1" />
-            <label
-              htmlFor={drawerToggleId}
-              aria-label="關閉菜單"
-              className={buttonVariants({
-                variant: "ghost",
-                shape: "circle",
-                className: responsive ? "lg:hidden" : undefined,
-              })}
-            >
-              <XIcon />
-            </label>
+            <NavbarStart>
+              <LogoButton />
+            </NavbarStart>
+            <NavbarEnd>
+              <label
+                htmlFor={drawerToggleId}
+                aria-label="關閉菜單"
+                className={cn(
+                  buttonVariants({ variant: "ghost", shape: "circle" }),
+                  responsive && "lg:hidden",
+                )}
+              >
+                <XIcon />
+              </label>
+            </NavbarEnd>
           </DrawerNavbar>
           <nav aria-label="主選單導覽" className="mt-4">
             <DrawerMenu />
@@ -58,7 +62,7 @@ export default function Drawer({
           <div className="px-4">
             <div className="bg-base-content/10 mx-4 my-2 h-px" />
           </div>
-          <Menu horizontal className="w-full px-4 py-0">
+          <Menu direction="horizontal" className="w-full px-4 py-0">
             <li>
               <GithubButton />
             </li>

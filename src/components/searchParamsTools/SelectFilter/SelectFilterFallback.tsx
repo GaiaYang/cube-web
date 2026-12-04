@@ -1,6 +1,6 @@
 import { cn } from "cn";
 
-import { Skeleton } from "@/components/daisy-ui/skeleton";
+import { Skeleton } from "@/daisy-ui/skeleton";
 
 export type SelectFilterFallbackProps = React.ComponentProps<"div">;
 

@@ -4,15 +4,15 @@ import type { ReactNode } from "react";
 import FirstTwoLayers from "@/components/cube/333/diagram/FirstTwoLayers";
 import OrientationLastLayer from "@/components/cube/333/diagram/OrientationLastLayer";
 import PermutationLastLayer from "@/components/cube/333/diagram/PermutationLastLayer";
+import GridList, { type ListRenderItem } from "@/components/list/GridList";
+import Article from "@/components/ui/Article";
+import OverlayLink from "@/components/ui/OverlayLink";
 import {
   Card,
   CardBody,
   CardFigure,
   CardTitle,
-} from "@/components/daisy-ui/card";
-import GridList, { type ListRenderItem } from "@/components/list/GridList";
-import Article from "@/components/ui/Article";
-import OverlayLink from "@/components/ui/OverlayLink";
+} from "@/daisy-ui/card";
 import { definitions as f2l } from "@/data/cube/333/f2l";
 import { definitions as oll } from "@/data/cube/333/oll";
 import { definitions as pll } from "@/data/cube/333/pll";

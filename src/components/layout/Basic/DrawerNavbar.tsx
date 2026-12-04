@@ -2,7 +2,7 @@
 
 import { cn } from "cn";
 
-import { Navbar } from "@/components/daisy-ui/navbar";
+import { Navbar } from "@/daisy-ui/navbar";
 
 import { drawerSideId } from "./config";
 import useScrolledClass from "./useScrolledClass";

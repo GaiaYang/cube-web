@@ -1,4 +1,4 @@
-import { Tab, Tabs } from "@/components/daisy-ui/tabs";
+import { Tab, Tabs } from "@/daisy-ui/tabs";
 
 import type { TabItem } from "./types";
 

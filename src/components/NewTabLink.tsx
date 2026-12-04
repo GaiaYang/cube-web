@@ -1,12 +1,13 @@
+import { cn } from "cn";
 import { ArrowUpRightIcon, ExternalLinkIcon } from "lucide-react";
 import NextLink, { type LinkProps } from "next/link";
 import * as z from "zod";
 
-import { Link, linkVariants } from "@/components/daisy-ui/link";
+import { Link, linkVariants } from "@/daisy-ui/link";
 
 export type NewTabLinkProps = Omit<
   React.ComponentProps<"a">,
-  keyof LinkProps<unknown>
+  keyof LinkProps<unknown> | "color"
 > &
   LinkProps<unknown> & {
     children?: React.ReactNode | undefined;
@@ -43,7 +44,7 @@ export default function NewTabLink({
       {...props}
       href={href}
       target="_blank"
-      className={linkVariants({ color: "primary", className })}
+      className={cn(linkVariants({ color: "primary" }), className)}
     >
       {children}
       <span className="ml-0.5 inline-flex">

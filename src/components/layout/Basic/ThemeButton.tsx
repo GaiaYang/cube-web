@@ -3,10 +3,10 @@
 import { useTheme } from "@wrksz/themes/client";
 import { cn } from "cn";
 
-import { Button, buttonVariants } from "@/components/daisy-ui/button";
-import { Loading } from "@/components/daisy-ui/loading";
-import { swapVariants } from "@/components/daisy-ui/swap";
 import ThemeIcon from "@/components/ThemeIcon";
+import { Button, buttonVariants } from "@/daisy-ui/button";
+import { Loading } from "@/daisy-ui/loading";
+import { swapVariants } from "@/daisy-ui/swap";
 import { options } from "@/data/options/theme";
 import { Themes } from "@/enums/theme";
 import useMounted from "@/hooks/useMounted";
@@ -41,12 +41,11 @@ export default function ThemeToggleButton() {
 
   return (
     <Button
-      type="button"
       onClick={handleToggleTheme}
       title="切換網站配色模式"
       shape="square"
       variant="ghost"
-      className={swapVariants({ rotate: true, active: true })}
+      className={swapVariants({ variant: "rotate", active: true })}
     >
       <span className="sr-only">切換網站配色模式</span>
       {/* 同一組件只改 class，才能觸發 swap CSS transition；勿在 SwapOn／SwapOff 間條件切換 */}

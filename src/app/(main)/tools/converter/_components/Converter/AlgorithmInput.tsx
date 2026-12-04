@@ -2,9 +2,9 @@ import { cn } from "cn";
 import { useAtomValue } from "jotai";
 import { Controller, useFormContext } from "react-hook-form";
 
-import { Fieldset } from "@/components/daisy-ui/fieldset";
-import { Input } from "@/components/daisy-ui/input";
-import { Label } from "@/components/daisy-ui/label";
+import { Fieldset } from "@/daisy-ui/fieldset";
+import { Input } from "@/daisy-ui/input";
+import { Label } from "@/daisy-ui/label";
 import { type Schema } from "@/forms/algorithmInput";
 
 import { cubeOrderAtom } from "./jotai";

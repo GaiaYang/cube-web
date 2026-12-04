@@ -2,9 +2,9 @@
 
 import { RotateCcwIcon } from "lucide-react";
 
-import { Button } from "@/components/daisy-ui/button";
-import { Join } from "@/components/daisy-ui/join";
-import { Select, SelectOption } from "@/components/daisy-ui/select";
+import { Button } from "@/daisy-ui/button";
+import { Join } from "@/daisy-ui/join";
+import { Select, SelectOption } from "@/daisy-ui/select";
 import type { Option } from "@/data/options/types";
 
 export interface SelectFilterProps<
@@ -56,7 +56,6 @@ export default function SelectFilter<T extends string>({
         {options.map(_renderOption)}
       </Select>
       <Button
-        type="button"
         onClick={() => {
           onValueChange(null);
         }}

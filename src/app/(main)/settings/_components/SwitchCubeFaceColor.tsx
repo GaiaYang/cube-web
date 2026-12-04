@@ -3,14 +3,14 @@ import { cn } from "cn";
 import { RotateCcwIcon } from "lucide-react";
 import { useShallow } from "zustand/shallow";
 
-import { Button } from "@/components/daisy-ui/button";
+import { Button } from "@/daisy-ui/button";
 import {
   Card,
   CardActions,
   CardBody,
   CardTitle,
-} from "@/components/daisy-ui/card";
-import { Fieldset, FieldsetLegend } from "@/components/daisy-ui/fieldset";
+} from "@/daisy-ui/card";
+import { Fieldset, FieldsetLegend } from "@/daisy-ui/fieldset";
 import { options } from "@/data/options/cube/color";
 import type { Option } from "@/data/options/types";
 import { CubeFaceColors } from "@/enums/cube/color";
@@ -77,7 +77,6 @@ export default function SwitchCubeFaceColor() {
         </Fieldset>
         <CardActions className="mt-6">
           <Button
-            type="button"
             disabled={isDisabled}
             variant="soft"
             color="error"

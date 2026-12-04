@@ -1,7 +1,7 @@
 import { cn } from "cn";
 import Link from "next/link";
 
-import { buttonVariants } from "@/components/daisy-ui/button";
+import { buttonVariants } from "@/daisy-ui/button";
 
 export type LogoButtonProps = Omit<
   React.ComponentPropsWithoutRef<typeof Link>,
@@ -13,10 +13,7 @@ export default function LogoButton({ className, ...props }: LogoButtonProps) {
     <Link
       {...props}
       href="/"
-      className={buttonVariants({
-        variant: "ghost",
-        className: cn("text-xl", className),
-      })}
+      className={cn(buttonVariants({ variant: "ghost" }), "text-xl", className)}
     >
       <span className="sr-only">前往首頁</span>
       Void Cube

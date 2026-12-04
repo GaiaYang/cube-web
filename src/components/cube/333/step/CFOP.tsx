@@ -1,4 +1,4 @@
-import { Step as DaisyStep, Steps } from "@/components/daisy-ui/steps";
+import { Step as DaisyStep, Steps } from "@/daisy-ui/steps";
 
 import type { CommonProps } from "./types";
 
@@ -39,7 +39,7 @@ export default function CFOPStep({
   }
 
   return (
-    <Steps vertical={direction === "vertical"} className={className}>
+    <Steps direction={direction} className={className}>
       {steps.map(_renderStep)}
     </Steps>
   );

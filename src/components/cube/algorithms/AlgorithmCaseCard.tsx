@@ -1,11 +1,11 @@
-import { Badge } from "@/components/daisy-ui/badge";
+import { Badge } from "@/daisy-ui/badge";
 import {
   Card,
   CardBody,
   CardFigure,
   CardTitle,
-} from "@/components/daisy-ui/card";
-import { Skeleton } from "@/components/daisy-ui/skeleton";
+} from "@/daisy-ui/card";
+import { Skeleton } from "@/daisy-ui/skeleton";
 
 export interface AlgorithmCaseCardProps {
   isLoading?: boolean;

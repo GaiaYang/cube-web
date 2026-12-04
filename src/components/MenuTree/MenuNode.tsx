@@ -2,7 +2,7 @@ import {
   MenuItem,
   MenuTitle,
   MenuTitleHeading,
-} from "@/components/daisy-ui/menu";
+} from "@/daisy-ui/menu";
 import type { MenuItem as MenuItemData } from "@/types/menu";
 
 import MenuDetails from "./MenuDetails";

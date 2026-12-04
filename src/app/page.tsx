@@ -2,8 +2,8 @@ import { cn } from "cn";
 import { MoveRightIcon } from "lucide-react";
 import Link from "next/link";
 
-import { buttonVariants } from "@/components/daisy-ui/button";
 import BasicLayout from "@/components/layout/Basic";
+import { buttonVariants } from "@/daisy-ui/button";
 
 export default function Home() {
   return (
@@ -30,17 +30,17 @@ export default function Home() {
         <div className="mt-10 flex items-center justify-center gap-x-6">
           <Link
             href="/tutorial/333/cfop"
-            className={buttonVariants({
-              color: "primary",
-              className: "group rounded-full",
-            })}
+            className={cn(
+              buttonVariants({ color: "primary" }),
+              "group rounded-full",
+            )}
           >
             開始速解
             <MoveRightIcon className="transition-transform group-hover:translate-x-1" />
           </Link>
           <Link
             href="/algs/333"
-            className={buttonVariants({ className: "rounded-full" })}
+            className={cn(buttonVariants(), "rounded-full")}
           >
             公式查詢
           </Link>

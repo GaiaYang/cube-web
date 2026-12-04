@@ -3,7 +3,7 @@
 import { cn } from "cn";
 import Link, { type LinkProps } from "next/link";
 
-import { menuStateClassName } from "@/components/daisy-ui/menu";
+import { menuStateClassName } from "@/daisy-ui/menu";
 
 import { useMenuState } from "./MenuState";
 

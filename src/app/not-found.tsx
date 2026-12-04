@@ -2,7 +2,7 @@ import { cn } from "cn";
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { buttonVariants } from "@/components/daisy-ui/button";
+import { buttonVariants } from "@/daisy-ui/button";
 
 import BackButton from "./_components/BackButton";
 

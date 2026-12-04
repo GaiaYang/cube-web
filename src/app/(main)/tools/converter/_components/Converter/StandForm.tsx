@@ -3,7 +3,7 @@ import { useState } from "react";
 import { FormProvider, type SubmitHandler } from "react-hook-form";
 
 import AlgorithmDisplay from "@/components/cube/algorithms/AlgorithmDisplay";
-import { Button } from "@/components/daisy-ui/button";
+import { Button } from "@/daisy-ui/button";
 import { type Schema } from "@/forms/algorithmInput";
 
 import AlgorithmInput from "./AlgorithmInput";

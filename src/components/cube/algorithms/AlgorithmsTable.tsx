@@ -1,5 +1,5 @@
-import { Table as DaisyTable } from "@/components/daisy-ui/table";
 import NewTabLink from "@/components/NewTabLink";
+import { Table as DaisyTable } from "@/daisy-ui/table";
 
 import AlgorithmDisplay from "./AlgorithmDisplay";
 

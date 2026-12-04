@@ -3,16 +3,16 @@ import { useTheme } from "@wrksz/themes/client";
 import { cn } from "cn";
 import { RotateCcwIcon } from "lucide-react";
 
-import { Button, buttonVariants } from "@/components/daisy-ui/button";
+import ThemeIcon from "@/components/ThemeIcon";
+import { Button, buttonVariants } from "@/daisy-ui/button";
 import {
   Card,
   CardActions,
   CardBody,
   CardTitle,
-} from "@/components/daisy-ui/card";
-import { Fieldset, FieldsetLegend } from "@/components/daisy-ui/fieldset";
-import { Join } from "@/components/daisy-ui/join";
-import ThemeIcon from "@/components/ThemeIcon";
+} from "@/daisy-ui/card";
+import { Fieldset, FieldsetLegend } from "@/daisy-ui/fieldset";
+import { Join } from "@/daisy-ui/join";
 import { options, type OptionType } from "@/data/options/theme";
 import useMounted from "@/hooks/useMounted";
 
@@ -25,12 +25,10 @@ export default function ThemeToggle() {
     return (
       <label
         key={id}
-        className={buttonVariants({
-          joinItem: true,
-          className: cn("has-checked:btn-primary", {
-            "btn-disabled": isDisabled,
-          }),
-        })}
+        className={cn(
+          buttonVariants({ joinItem: true, disabled: isDisabled }),
+          "has-checked:btn-primary",
+        )}
       >
         <input
           type="radio"
@@ -60,7 +58,6 @@ export default function ThemeToggle() {
         </Fieldset>
         <CardActions className="mt-6">
           <Button
-            type="button"
             disabled={isDisabled}
             onClick={() => {
               setTheme("system");

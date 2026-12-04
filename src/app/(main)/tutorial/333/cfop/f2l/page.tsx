@@ -1,10 +1,10 @@
 import { CircleAlertIcon } from "lucide-react";
 import { type Metadata } from "next";
 
-import { Alert } from "@/components/daisy-ui/alert";
 import NewTabLink from "@/components/NewTabLink";
 import Notices from "@/components/Notices";
 import Article from "@/components/ui/Article";
+import { Alert } from "@/daisy-ui/alert";
 
 export const metadata: Metadata = {
   title: "F2L",

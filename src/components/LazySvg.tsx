@@ -4,7 +4,7 @@ import { cn } from "cn";
 import React, { useMemo } from "react";
 import { useInView } from "react-intersection-observer";
 
-import { skeletonClassName } from "@/components/daisy-ui/skeleton";
+import { skeletonClassName } from "@/daisy-ui/skeleton";
 import mergeRefs from "@/utils/mergeRefs";
 
 export interface LazySvgOptions {

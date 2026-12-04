@@ -2,7 +2,7 @@
 
 import { useEffect, useEffectEvent, useRef } from "react";
 
-import { DrawerToggle as DaisyDrawerToggle } from "@/components/daisy-ui/drawer";
+import { DrawerToggle as DaisyDrawerToggle } from "@/daisy-ui/drawer";
 
 import { drawerMenuId, drawerToggleId } from "./config";
 
