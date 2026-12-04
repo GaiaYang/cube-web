@@ -17,9 +17,10 @@ export default function AlgorithmDisplay({
   return (
     <code
       className={cn(
-        "not-prose rounded-box font-mono text-sm",
-        "flex min-h-10 items-center px-3!",
-        "hover:bg-base-300!",
+        "not-prose inline-flex w-fit max-w-full min-h-10 items-center",
+        "rounded-box bg-base-200 px-3 py-2",
+        "font-mono text-sm leading-normal text-base-content",
+        "wrap-break-word whitespace-pre-wrap",
         className,
       )}
     >
